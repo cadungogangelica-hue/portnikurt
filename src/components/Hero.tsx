@@ -25,13 +25,13 @@ const Hero = () => {
             {/* Image Container */}
             <div className="relative w-full h-full rounded-full border-4 border-white/10 overflow-hidden shadow-2xl z-10">
               <img 
-                src="/src/assets/profile.jpg" 
-                alt="Profile" 
-                className="w-full h-full object-cover"
-                onError={(e) => {
-                  const target = e.target as HTMLImageElement;
-                  target.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=800";
-                }}
+                src="/assets/profile.jpg" 
+              alt="Profile" 
+              className="w-full h-full object-cover"
+              onError={(e) => {
+                const target = e.target as HTMLImageElement;
+                target.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=800";
+              }}
               />
             </div>
 

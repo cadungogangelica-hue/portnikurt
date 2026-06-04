@@ -7,7 +7,7 @@ const projects = [
     title: "ShoeWise AI Web",
     category: "Web Design",
     description: "An innovative e-commerce platform that uses AI to find the perfect footwear fit. Features a smart recommendation engine and a modern design.",
-    image: "/src/assets/showise.png",
+    image: "/assets/showise.png",
     tags: ["Figma", "React", "AI Integration", "Tailwind"],
     link: "#",
     github: "#"
@@ -16,7 +16,7 @@ const projects = [
     title: "ShoeWise Mobile App",
     category: "Mobile UI/UX",
     description: "The mobile companion for ShoeWise, optimized for on-the-go scanning and smart shoe recommendations with a seamless checkout flow.",
-    image: "/src/assets/showise_mobleapp.jpg",
+    image: "/assets/showise_mobleapp.jpg",
     tags: ["Mobile Design", "Figma", "User Experience"],
     link: "#",
     github: "#"
@@ -25,7 +25,7 @@ const projects = [
     title: "CAPS Project",
     category: "UI Design & Frontend",
     description: "A comprehensive management system developed with a focus on high-fidelity UI design and modern frontend implementation for seamless user experiences.",
-    image: "/src/assets/caps.png",
+    image: "/assets/caps.png",
     tags: ["Figma", "React", "Tailwind CSS", "UI Design"],
     link: "#",
     github: "#"

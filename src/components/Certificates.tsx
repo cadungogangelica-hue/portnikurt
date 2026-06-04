@@ -7,13 +7,13 @@ const certificates = [
     title: "Certificate of Participation",
     issuer: "Level App 3.0",
     date: "May 2026",
-    image: "/src/assets/cert1.png",
+    image: "/assets/cert1.png",
   },
   {
     title: "Ethical Hacker",
     issuer: "Cisco Networking Academy",
     date: "Dec 2025",
-    image: "/src/assets/cert2.png",
+    image: "/assets/cert2.png",
   }
 ];
 
