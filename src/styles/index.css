@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 115 137 241;
+    --primary-foreground: 255 255 255;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-300;
+  }
+
+  html.dark body {
+    @apply bg-slate-950 text-slate-50;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-400 via-primary-500 to-indigo-400;
+  }
+  
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 dark:bg-white/5 dark:border-white/10;
+  }
+  
+  .glass-card {
+    @apply glass rounded-2xl transition-all duration-300 hover:bg-white/20 hover:border-white/30 dark:hover:bg-white/10 dark:hover:border-white/20;
+  }
+}
